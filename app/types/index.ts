@@ -28,6 +28,5 @@ export type BookCardProps = {
 };
 
 export type PillProps = {
-  children: ReactNode;
-  className?: string;
+  category: string;
 };
