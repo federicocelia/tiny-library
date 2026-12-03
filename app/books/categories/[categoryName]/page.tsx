@@ -15,10 +15,10 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
   return (
     <section className="space-y-8">
-      <div>
-        <h1 className="text-4xl font-bold">{category.label}</h1>
+      <div className="mb-12">
+        <h1 className="mb-4 text-5xl font-bold">{category.label}</h1>
 
-        <p className="text-muted-foreground mt-2">
+        <p className="text-lg text-gray-600">
           {booksInCategory.length} books found
         </p>
       </div>

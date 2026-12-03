@@ -57,3 +57,7 @@ export type CategoryPageProps = {
     categoryName: string;
   }>;
 };
+
+export type BooksLayoutProps = {
+  children: ReactNode;
+};

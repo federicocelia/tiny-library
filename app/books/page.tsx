@@ -7,7 +7,7 @@ export default async function BooksPage() {
   const filteredBooks = books;
 
   return (
-    <main className="px-8 py-12 md:px-12 lg:px-20">
+    <main>
       <div className="mb-12">
         <h1 className="mb-4 text-5xl font-bold">Books</h1>
 
