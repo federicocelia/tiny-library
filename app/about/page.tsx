@@ -27,7 +27,7 @@ export default function AboutPage() {
 
             <p className="max-w-lg text-xl leading-relaxed text-gray-700">
               Tiny Library started as a simple idea: make it easier for curious
-              readers to actually find books they'll love, not just scroll
+              readers to actually find books they&apos;ll love, not just scroll
               endless lists. Every title here is chosen with care, not
               algorithms.
             </p>
@@ -83,10 +83,10 @@ export default function AboutPage() {
         <h2 className="mb-8 text-6xl font-bold text-gray-900">Our Vision</h2>
 
         <p className="mb-10 text-2xl leading-relaxed text-gray-800">
-          At Tiny Library, we believe a good book shouldn't be hard to find. Our
-          vision is to create a small, carefully curated space where every title
-          earns its place on the shelf and readers can trust that anything they
-          pick up is worth their time.
+          At Tiny Library, we believe a good book shouldn&apos;t be hard to
+          find. Our vision is to create a small, carefully curated space where
+          every title earns its place on the shelf and readers can trust that
+          anything they pick up is worth their time.
         </p>
 
         <div className="mb-10 h-px w-48 bg-gray-400" />
@@ -94,9 +94,9 @@ export default function AboutPage() {
         <p className="text-2xl leading-relaxed text-gray-800">
           Instead of overwhelming you with thousands of options, Tiny Library
           focuses on a modest collection that feels personal and approachable.
-          We want readers to feel like they've stepped into a cosy, well-loved
-          library where someone has already done the hard work of sorting
-          through the noise.
+          We want readers to feel like they&apos;ve stepped into a cosy,
+          well-loved library where someone has already done the hard work of
+          sorting through the noise.
         </p>
       </section>
     </main>

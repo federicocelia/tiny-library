@@ -41,7 +41,6 @@ export type RootLayoutProps = Readonly<{
 
 export type BooksLayoutProps = {
   children: ReactNode;
-  activeCategory: string;
 };
 
 /* -------------------------------------------------------------------------- */

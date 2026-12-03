@@ -33,7 +33,7 @@ export function getRecommendation(book: Book): string {
         ? "It has become a reader favorite among Tiny Library members."
         : "It is a hidden gem that deserves more attention.";
 
-  return `${categoryDescriptions[book.category] ?? `${book.name} offers a unique reading experience.`} Written by ${book.author}, this title showcases the author's style and perspective. ${popularity}`;
+  return `${categoryDescriptions[book.category] ?? `${book.name} offers a unique reading experience.`} Written by ${book.author}, this title showcases the author&apos;s style and perspective. ${popularity}`;
 }
 
 export function getAllCategories(): Category[] {

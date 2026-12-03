@@ -64,7 +64,7 @@
   },
   {
     "id": 8,
-    "name": "The Silk Merchant's Daughter",
+    "name": "The Silk Merchant&apos;s Daughter",
     "author": "Lydia Chen",
     "likes": 892,
     "image": "/book-placeholder.jpg",
@@ -82,7 +82,7 @@
   },
   {
     "id": 10,
-    "name": "Start Before You're Ready",
+    "name": "Start Before You&apos;re Ready",
     "author": "Maya Patel",
     "likes": 1124,
     "image": "/book-placeholder.jpg",
@@ -226,7 +226,7 @@
   },
   {
     "id": 26,
-    "name": "The Printer's Revolt",
+    "name": "The Printer&apos;s Revolt",
     "author": "Hans Mueller",
     "likes": 567,
     "image": "/book-placeholder.jpg",

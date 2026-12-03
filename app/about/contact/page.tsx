@@ -23,7 +23,7 @@ export default function ContactPage() {
 
             <li>
               Careers: Interested in joining Tiny Library? Send a short note and
-              we'll get back to you.
+              we&apos;ll get back to you.
             </li>
           </ul>
 
@@ -38,7 +38,8 @@ export default function ContactPage() {
           </p>
 
           <p>
-            We're a small team, so we don't list a phone number. Email is best.
+            We&apos;re a small team, so we don&apos;t list a phone number. Email
+            is best.
           </p>
         </div>
       </section>
