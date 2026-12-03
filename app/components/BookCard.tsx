@@ -6,16 +6,18 @@ export default function BookCard({ book }: BookCardProps) {
   return (
     <article
       className="
-        overflow-hidden
-        rounded-lg
-        border
-        border-gray-300
-        bg-white
-        transition-all
-        duration-300
-        hover:-translate-y-1
-        hover:shadow-xl
-      "
+       overflow-hidden
+    rounded-lg
+    border
+    border-gray-300
+    bg-white
+    transition-all
+    duration-300
+    hover:-translate-y-1
+    hover:border-orange-100
+    hover:shadow-[0_4px_16px_rgba(249,115,22,0.15)]
+    focus-within:border-orange-500
+    focus-within:shadow-[0_4px_16px_rgba(249,115,22,0.15)]"
     >
       <Image
         src={book.image}

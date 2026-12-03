@@ -1,10 +1,10 @@
-import Link from "next/link";
-
-import BookCard from "../components/BookCard";
+import BooksGrid from "../components/BooksGrid";
 import { getAllBooks } from "../lib/books";
 
 export default async function BooksPage() {
   const books = await getAllBooks();
+
+  const filteredBooks = books;
 
   return (
     <main className="px-8 py-12 md:px-12 lg:px-20">
@@ -16,21 +16,7 @@ export default async function BooksPage() {
         </p>
       </div>
 
-      <section
-        className="
-        grid
-        gap-10
-        sm:grid-cols-2
-        lg:grid-cols-3
-        xl:grid-cols-4
-        "
-      >
-        {books.map((book) => (
-          <Link href={`/books/${book.id}`} key={book.id}>
-            <BookCard book={book} />
-          </Link>
-        ))}
-      </section>
+      <BooksGrid books={filteredBooks} />
     </main>
   );
 }

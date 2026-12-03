@@ -1,14 +1,35 @@
 import type { ReactNode } from "react";
 
 // Data Types
+export type BookCategorySlug =
+  | "fiction"
+  | "non-fiction"
+  | "romance"
+  | "fantasy"
+  | "thriller"
+  | "horror"
+  | "historical"
+  | "biography"
+  | "self-help";
+
+export type Category = {
+  id: number;
+  slug: BookCategorySlug;
+  label: string;
+};
+
 export type Book = {
   id: number;
   name: string;
   author: string;
   likes: number;
   image: string;
-  category: string;
+  category: BookCategorySlug;
   dateAdded: string;
+};
+
+export type BooksGridProps = {
+  books: Book[];
 };
 
 // Page Types
