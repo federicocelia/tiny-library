@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 
+import NavLink from "./NavLink";
+
 export default function Navbar() {
   return (
     <nav className="flex items-center justify-between border-b px-6 py-4">
@@ -18,18 +20,11 @@ export default function Navbar() {
       </Link>
 
       <div className="flex gap-6">
-        <Link
-          href="/books"
-          className="transition-colors duration-200 hover:text-orange-500 focus:outline-none focus:text-orange-500"
-        >
+        <NavLink href="/books" matchPrefix>
           Books
-        </Link>
-        <Link
-          href="/about"
-          className="transition-colors duration-200 hover:text-orange-500 focus:outline-none focus:text-orange-500"
-        >
-          About
-        </Link>
+        </NavLink>
+
+        <NavLink href="/about">About</NavLink>
       </div>
     </nav>
   );

@@ -1,11 +1,7 @@
 import Link from "next/link";
 
 import BookCard from "./BookCard";
-import type { Book } from "../types";
-
-type BooksGridProps = {
-  books: Book[];
-};
+import type { BooksGridProps } from "../types/index";
 
 export default function BooksGrid({ books }: BooksGridProps) {
   return (

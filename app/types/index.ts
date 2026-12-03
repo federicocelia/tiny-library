@@ -1,6 +1,9 @@
 import type { ReactNode } from "react";
 
-// Data Types
+/* -------------------------------------------------------------------------- */
+/*                                 Data Models                                */
+/* -------------------------------------------------------------------------- */
+
 export type BookCategorySlug =
   | "fiction"
   | "non-fiction"
@@ -28,28 +31,27 @@ export type Book = {
   dateAdded: string;
 };
 
-export type BooksGridProps = {
-  books: Book[];
-};
+/* -------------------------------------------------------------------------- */
+/*                               Layout Props                                 */
+/* -------------------------------------------------------------------------- */
 
-// Page Types
 export type RootLayoutProps = Readonly<{
   children: React.ReactNode;
 }>;
+
+export type BooksLayoutProps = {
+  children: ReactNode;
+  activeCategory: string;
+};
+
+/* -------------------------------------------------------------------------- */
+/*                                Page Props                                  */
+/* -------------------------------------------------------------------------- */
 
 export type BookDetailPageProps = {
   params: Promise<{
     id: string;
   }>;
-};
-
-// Component Types
-export type BookCardProps = {
-  book: Book;
-};
-
-export type PillProps = {
-  category: string;
 };
 
 export type CategoryPageProps = {
@@ -58,6 +60,44 @@ export type CategoryPageProps = {
   }>;
 };
 
-export type BooksLayoutProps = {
-  children: ReactNode;
+export type BooksPageProps = {
+  searchParams: Promise<{
+    query?: string;
+  }>;
+};
+
+/* -------------------------------------------------------------------------- */
+/*                              Component Props                               */
+/* -------------------------------------------------------------------------- */
+
+export type BookCardProps = {
+  book: Book;
+};
+
+export type BooksGridProps = {
+  books: Book[];
+};
+
+export type PillProps = {
+  category: string;
+};
+
+export type NavLinkProps = {
+  href: string;
+  children: React.ReactNode;
+  className?: string;
+  activeClassName?: string;
+  matchPrefix?: boolean;
+};
+
+export type CategoryNavProps = {
+  categories: {
+    slug: string;
+    label: string;
+  }[];
+  mobile?: boolean;
+};
+
+export type BooksSearchProps = {
+  query?: string;
 };
