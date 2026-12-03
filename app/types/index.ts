@@ -51,3 +51,9 @@ export type BookCardProps = {
 export type PillProps = {
   category: string;
 };
+
+export type CategoryPageProps = {
+  params: Promise<{
+    categoryName: string;
+  }>;
+};

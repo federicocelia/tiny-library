@@ -1,5 +1,7 @@
 import books from "../data/books.json";
+import categories from "../data/categories.json";
 import type { Book } from "../types";
+import type { Category } from "../types";
 
 export async function getAllBooks(): Promise<Book[]> {
   return books as Book[];
@@ -32,4 +34,24 @@ export function getRecommendation(book: Book): string {
         : "It is a hidden gem that deserves more attention.";
 
   return `${categoryDescriptions[book.category] ?? `${book.name} offers a unique reading experience.`} Written by ${book.author}, this title showcases the author's style and perspective. ${popularity}`;
+}
+
+export function getAllCategories(): Category[] {
+  return categories as Category[];
+}
+
+export function getCategoryBySlug(slug: string): Category | undefined {
+  return (categories as Category[]).find(
+    (category) => category.slug.toLowerCase() === slug.toLowerCase(),
+  );
+}
+
+export async function getBooksByCategory(
+  categorySlug: string,
+): Promise<Book[]> {
+  const books = await getAllBooks();
+
+  return books.filter(
+    (book) => book.category.toLowerCase() === categorySlug.toLowerCase(),
+  );
 }
